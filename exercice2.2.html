@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcul racine</title>
+</head>
+<body>
+    <h1>calcule et affiche la racine carrée du nombre </h1>
+     <label for="nombre"> Entrez un nombre </label>
+    <input type="number" id="nombre" name="nombre">
+    <button onclick="racineCarre()">Calculer</button><br><br>
+
+    <p id="resultat"></p>
+
+    <script>
+        function racineCarre() {
+            let nombre = document.getElementById("nombre").value;
+            let resultat = "";
+
+            if (nombre === "") {
+                resultat = "entrez un nombre.";
+            } else if (nombre < 0) {
+                resultat = "Impossible de calculer la racine carrée d’un nombre négatif.";
+            } else {
+                let racine = Math.sqrt(nombre);
+                resultat = `La racine carrée de ${nombre} est ${racine}`;
+            }
+
+            document.getElementById("resultat").textContent = resultat;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,575 @@
+body {
+  font-family: 'Century Gothic', calibri, serif;
+  font-size: 12px;
+  margin: 0px;
+  padding: 0px;
+  overflow-x: hidden;
+}
+
+header {
+  height: 50PX;
+  margin: 0;
+  width: 100%;
+
+}
+
+.name {
+  color: #0fdbd0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.banner {
+  height: 100vh;
+  padding: 50px;
+  display: flex;
+  width: auto;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.banner .bnlink {
+  display: flex;
+  width: 50%;
+  text-align: center;
+}
+
+.banner .bnimg {
+  width: 50%;
+}
+
+.banner .bnimg img {
+  width: 100%;
+}
+
+.banner .bnlink p {
+  font-size: 28px;
+  text-align: center;
+  line-height: 1.9;
+  font-weight: 500;
+}
+
+.banner .bnlink .span-ap {
+  color: #0fdbd0;
+}
+
+
+
+.banner .btn-project {
+  padding: 15px;
+  background-color: #0fdbd0;
+  border-radius: 8px;
+  font-size: 18px;
+  color: white;
+  font-weight: bold;
+}
+
+.banner .btn-project:hover {
+  background-color: #43f1e8;
+  cursor: pointer;
+}
+
+.banner img {
+  height: 50%;
+}
+
+.banner .btn-project {
+  text-decoration: none;
+}
+
+.banner .bnlink {
+  display: block;
+
+}
+
+/* partie a propos */
+
+.apropos {
+  padding: 50px;
+  height: 60vh;
+  background-color: rgb(246, 246, 246);
+}
+
+.apropos .sec h1 {
+  color: #0fdbd0;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+
+.apropos .sec .app-desc {
+  display: flex;
+  margin-top: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.apropos .span-ap {
+  color: #0fdbd0;
+}
+
+.apropos .sec .app-desc .left {
+  width: 50%;
+}
+
+.apropos .apropos-p {
+  font-size: 15px;
+  color: #000;
+  line-height: 25px;
+  font-weight: 700;
+}
+
+.apropos .sec .app-desc .right {
+  width: 50%;
+}
+
+.apropos .sec .app-desc .right p {
+  width: 80%;
+}
+
+.apropos .sec .app-desc .left a {
+  text-decoration: none;
+  color: white;
+  padding: 15px;
+  font-weight: 900;
+  font-size: 18px;
+  background-color: #0fdbd0;
+  border-radius: 8px;
+}
+
+.apropos .sec .app-desc .left a:hover {
+  background-color: #43f1e8;
+}
+
+.apropos .app-desc .right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.apropos .app-desc .right .right-img {
+  background-color: #0fdbd0;
+  padding: 4px;
+  border-radius: 100%;
+}
+
+.apropos .app-desc .right img {
+  width: 250px;
+  height: 250px;
+  border-radius: 100%;
+}
+
+/* fin la partie apropos */
+
+/* debut partie projet */
+.projets {
+  height: 80vh;
+  background-color: white;
+}
+
+.projets .sec h1 {
+  color: #0fdbd0;
+  font-size: 20px;
+  margin: 20px;
+  padding: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.projets .proj-desc {
+  display: flex;
+  margin-top: 40px;
+  width: 100%;
+  justify-content: space-evenly;
+  align-content: center;
+}
+
+.projets .proj-desc .left,
+.projets .proj-desc .middle,
+.projets .proj-desc .right {
+  background-color: #f3f1f1;
+  border-radius: 10px;
+  padding: 30px;
+  color: white;
+  display: block;
+  width: 20%;
+  text-align: center;
+}
+
+.projets .proj-desc .left p,
+.projets .proj-desc .middle p,
+.projets .proj-desc .right p {
+  line-height: 25px;
+  color: #000;
+  font-size: small;
+  font-weight: 800;
+}
+
+.projets .proj-desc a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 5px 30px;
+  background-color: #0fdbd0;
+}
+
+.projets .proj-desc a:hover {
+  background-color: #43f1e8;
+}
+
+/* fin partie projet */
+
+/* debut de la partie mes competences */
+
+.competences {
+  height: 80vh;
+  background-color: rgb(181, 178, 178);
+}
+
+.competences .sec h1 {
+  padding: 30px;
+}
+
+.competences .skills {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-around;
+}
+
+.competences .skills div {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 10px 25px;
+  width: 40%;
+
+}
+
+.competences .skills div h2 {
+  text-align: center;
+}
+
+.competences .skills .title {
+  font-weight: 600;
+  color: #000;
+}
+
+.competences .skills .sk {
+  display: flex;
+  padding: 5px;
+  width: auto;
+  flex-direction: column;
+}
+
+
+.competences .skills .progress-container {
+  width: 100%;
+  /* largeur totale */
+  height: 10px;
+  /* hauteur */
+  background: #ddd;
+  /* couleur de fond */
+  border-radius: 10px;
+  padding: 0;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+
+
+.competences .skills .progress-g {
+  display: block;
+  height: 100%;
+  width: 80%;
+  border-radius: 10px !important;
+  /* pourcentage de progression */
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border-radius: 10px 0 0 10px;
+  transition: width 0.4s ease;
+}
+
+.competences .skills .progress-r {
+  display: block;
+  height: 100%;
+  width: 60%;
+  border-radius: 10px !important;
+  /* pourcentage de progression */
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border-radius: 10px 0 0 10px;
+  transition: width 0.4s ease;
+}
+
+.competences .skills .progress-a {
+  display: block;
+  height: 100%;
+  width: 70%;
+  border-radius: 10px !important;
+  /* pourcentage de progression */
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border-radius: 10px 0 0 10px;
+  transition: width 0.4s ease;
+}
+
+.competences .skills .progress-h {
+  display: block;
+  height: 100%;
+  width: 85%;
+  border-radius: 10px !important;
+  /* pourcentage de progression */
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border-radius: 10px 0 0 10px;
+  transition: width 0.4s ease;
+}
+
+.competences .skills .progress-css {
+  display: block;
+  height: 100%;
+  width: 50%;
+  border-radius: 10px !important;
+  /* pourcentage de progression */
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border-radius: 10px 0 0 10px;
+  transition: width 0.4s ease;
+}
+
+.competences .skills .progress-js {
+  display: block;
+  height: 100%;
+  width: 65%;
+  border-radius: 10px !important;
+  /* pourcentage de progression */
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border-radius: 10px 0 0 10px;
+  transition: width 0.4s ease;
+}
+
+.competences .skills .progress-vs {
+  display: block;
+  height: 100%;
+  width: 90%;
+  border-radius: 10px !important;
+  /* pourcentage de progression */
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  border-radius: 10px 0 0 10px;
+  transition: width 0.4s ease;
+}
+
+
+/* fin de la partie mes competences */
+
+/* debut de la partie contact */
+.contact {
+  height: 100vh;
+  padding: 20px;
+  background-color: rgb(54, 53, 53);
+
+}
+
+.contact .comp {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact .comp h1 {
+  color: #fff;
+  font-size: xx-large;
+}
+
+
+
+.contact .btn-send:hover {
+  background-color: #43f1e8;
+}
+
+.contact .fullname {
+  display: flex;
+  flex-direction: row;
+  align-self: center;
+  width: 100%;
+}
+
+label {
+  color: #fff;
+}
+
+.contact .fullname input {
+  height: 30px;
+  width: 250px;
+  border: 1px solid #0fdbd0;
+  border-radius: 8px;
+}
+
+.contact .fullname .space {
+  width: 20px;
+}
+
+.contact .fullname div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.contact .subject {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact .subject label {
+  text-align: start;
+}
+
+
+
+.contact .subject input {
+  height: 30px;
+  width: 100%;
+  border: 1px solid #0fdbd0;
+  border-radius: 8px;
+}
+
+.contact .message {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact .message label {
+  text-align: start;
+}
+
+
+.contact textarea {
+  width: 100%;
+  border: 1px solid #0fdbd0;
+  border-radius: 8px;
+}
+
+.contact .send {
+  display: flex;
+  justify-content: center;
+}
+
+.contact .btn-send {
+  background-color: #0fdbd0;
+  margin-top: 10px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+  border: 1px solid #fff;
+  color: #fff;
+  font-size: 18px;
+}
+
+
+h1 {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+
+}
+
+footer {
+
+  height: 50px;
+  padding-top: 30px;
+  text-align: justify;
+  background-color: rgb(235, 233, 233);
+  border-color: 2px solid green;
+}
+
+
+nav {
+  width: 100%;
+  background-color: black;
+}
+
+nav ul {
+  margin: Opx;
+  padding: 0px;
+}
+
+nav li {
+  list-style: none;
+  float: left;
+}
+
+nav a {
+  display: inline-block;
+  text-decoration: none;
+  padding: 20px 30px;
+  color: white;
+  font-size: 15px;
+
+}
+
+.table {
+  display: table;
+  margin: 0 auto;
+
+}
+
+.menu-ind:hover {
+  border-top: 5px solid greenyellow;
+  background-attachment: gray;
+  color: blue;
+}
+
+.menu-ap:hover {
+  border-top: 5px solid rgb(0, 42, 255);
+  background-attachment: gray;
+}
+
+.menu-pro:hover {
+  border-top: 5px solid rgb(100, 8, 8);
+  background-attachment: gray;
+}
+
+.menu-comp:hover {
+  border-top: 5px solid plum;
+  background-attachment: gray;
+}
+
+.menu-con:hover {
+  border-top: 5px solid rgb(255, 47, 113);
+  background-attachment: gray;
+}
+
+/* section {
+  width: 100%;
+  min-height: 300px;
+  padding-bottom: 0px;
+  margin-bottom: 5px;
+} */
+
+
+
+@media screen and(max-width: 780px) {
+  header {
+    height: 5px;
+  }
+
+  nav li a {
+    font-size: 5px;
+    padding: 5px;
+  }
+
+  nav li:hover a {
+
+    padding: 5px 5px 5px 5px;
+  }
+
+}

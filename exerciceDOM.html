@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajout</title>
+</head>
+<body>
+    
+<h3> Ajouter un élément à la fin du tableau</h3>
+  <p id="tableau"></p>
+  
+  <input type="text" id="nouvelElement" placeholder="Entrez un élément">
+  <button onclick="ajouterPays()">Ajouter</button>
+  
+  <script>
+  
+    let pays = ["RDC", "CANADA", "USA"];
+    
+  
+    document.getElementById("tableau").innerHTML = pays.join(", ");
+    
+    // Fonction pour ajouter un élément
+    function ajouterPays() {
+      let element = document.getElementById("nouvelElement").value;
+      
+      if (element.trim() !== "") {
+        pays.push(element); // Ajoute à la fin
+        document.getElementById("tableau").innerHTML = pays.join(", ");
+        document.getElementById("nouvelElement").value = ""; // Vide le champ
+      } else {
+        alert("Veuillez entrer un élément.");
+      }
+    }
+  </script>
+
+</body>
+</html>
